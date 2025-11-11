@@ -160,6 +160,3 @@ python main_rev.py --n 4 --rank 2
 1. `python main.py --perm ...` （Ranking）
 2. `python main_rev.py --n ... --rank ...` （Unranking）
 3. 对比结果一致性。
-
-```
-
